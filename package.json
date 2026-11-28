@@ -1,0 +1,44 @@
+{
+  "name": "rfid-catalog-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency Model Context Protocol (MCP) server and CLI for selecting 190+ ValenID RFID readers, OEM modules, UHF tags, and calculating door access BOMs & Wiegand voltage drop.",
+  "type": "module",
+  "main": "./index.mjs",
+  "bin": {
+    "rfid-catalog-mcp": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "catalog-snapshot.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "rfid",
+    "nfc",
+    "access-control",
+    "wiegand",
+    "osdp",
+    "uhf-rfid",
+    "bom"
+  ],
+  "author": "ValenID Engineering <sales@valenid.com> (https://valenid.com)",
+  "license": "MIT",
+  "homepage": "https://valenid.com/tools/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zhnepi/rfid-catalog-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zhnepi/rfid-catalog-mcp/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
